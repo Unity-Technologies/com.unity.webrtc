@@ -1,5 +1,7 @@
 # Tutorial
 
+[!INCLUDE [banner-message](snippets/banner-message.md)]
+
 This tutorial will cover the basics of using the WebRTC package.
 
 

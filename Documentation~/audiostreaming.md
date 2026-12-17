@@ -1,5 +1,7 @@
 # Audio streaming
 
+[!INCLUDE [banner-message](snippets/banner-message.md)]
+
 This package provides the [`AudioStreamTrack`](../api/Unity.WebRTC.AudioStreamTrack.html) class for streaming audio, allowing the sending and receiving of [`AudioSource`](https://docs.unity3d.com/ScriptReference/AudioSource.html). Also, by using the [`SetData`](../api/Unity.WebRTC.AudioStreamTrack.html#Unity_WebRTC_AudioStreamTrack_SetData_) method, raw audio data other than [`AudioSource`](https://docs.unity3d.com/ScriptReference/AudioSource.html) can be sent.
 
 > [!NOTE]
