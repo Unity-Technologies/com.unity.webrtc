@@ -1,5 +1,7 @@
 # Samples
 
+[!INCLUDE [banner-message](snippets/banner-message.md)]
+
 The package contains the following samples. 
 
 | Scene | Details |
