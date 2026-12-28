@@ -1,11 +1,16 @@
 {
     "ErrorExceptions": [
+        {
+            "ValidationTest": "API Validation",
+            "ExceptionMessage": "New assembly \"Unity.WebRTC.EditorTests\" may only be added in a new minor or major version.",
+            "PackageVersion": "3.0.1"
+        }
     ],
     "WarningExceptions": [
         {
             "ValidationTest": "Restricted File Type Validation",
             "ExceptionMessage": "/Runtime/Plugins/x86_64/webrtc.dll should not be included in packages unless absolutely necessary. Please confirm that its inclusion is deliberate and intentional.",
-            "PackageVersion": "3.0.0-pre.8"
+            "PackageVersion": "3.0.1"
         }
     ]
 }
