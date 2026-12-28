@@ -14,7 +14,7 @@ public class WebRTCSettings : AnnotatedSettingsBase
     // update this to list all packages in this repo that you want to release.
     Dictionary<string, PackageOptions> PackageOptions = new()
     {
-        { "com.unity.webrtc", new PackageOptions { ReleaseOptions = new ReleaseOptions() { IsReleasing = true }, AdditionalEditorVersions = [new UnityEditor(new EditorVersion("6000.2", ""))] } }
+        { "com.unity.webrtc", new PackageOptions { ReleaseOptions = new ReleaseOptions() { IsReleasing = true }, MaximumEditorVersion = "6000.3", AdditionalEditorVersions = [new UnityEditor(new EditorVersion("6000.2", ""))] } }
     };
 
     public WebRTCSettings()
