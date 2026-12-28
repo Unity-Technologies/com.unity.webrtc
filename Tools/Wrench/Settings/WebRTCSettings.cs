@@ -1,5 +1,7 @@
 using RecipeEngine.Api.Settings;
+using RecipeEngine.Modules.Wrench.Helpers;
 using RecipeEngine.Modules.Wrench.Models;
+using RecipeEngine.Modules.Wrench.Platforms;
 using RecipeEngine.Modules.Wrench.Settings;
 
 namespace WebRTC.Cookbook.Settings;
@@ -12,7 +14,7 @@ public class WebRTCSettings : AnnotatedSettingsBase
     // update this to list all packages in this repo that you want to release.
     Dictionary<string, PackageOptions> PackageOptions = new()
     {
-        { "com.unity.webrtc", new PackageOptions { ReleaseOptions = new ReleaseOptions() { IsReleasing = true }, AdditionalEditorVersions = ["6000.0", "6000.2"] } }
+        { "com.unity.webrtc", new PackageOptions { ReleaseOptions = new ReleaseOptions() { IsReleasing = true }, AdditionalEditorVersions = [new UnityEditor(new EditorVersion("6000.2", ""))] } }
     };
 
     public WebRTCSettings()
