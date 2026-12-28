@@ -9,4 +9,3 @@
     * [DataChannel](datachannel.md)
     * [Get statistics](statistics.md)
     * [WebRTC statistics tool](webrtcstats.md)
-* [Contributing](contributing.md)

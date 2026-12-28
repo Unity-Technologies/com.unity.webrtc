@@ -1,5 +1,7 @@
 # Video streaming
 
+[!INCLUDE [banner-message](snippets/banner-message.md)]
+
 WebRTC enables streaming video between peers. It can stream video rendered by Unity to multiple browsers at the same time.
 
 > [!NOTE]

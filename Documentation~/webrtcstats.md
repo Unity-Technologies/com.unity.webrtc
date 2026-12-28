@@ -1,5 +1,7 @@
 # WebRTC statistics tool
 
+[!INCLUDE [banner-message](snippets/banner-message.md)]
+
 Provides a tool to display statistics about WebRTC in the editor.
 
 ## How to use

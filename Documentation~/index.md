@@ -1,5 +1,7 @@
 # WebRTC 
 
+[!INCLUDE [banner-message](snippets/banner-message.md)]
+
 WebRTC for Unity is a package that allows [WebRTC](https://webrtc.org) to be used in Unity. 
 
 First, please check [the requirements](requirements.md) to make sure that the platform you are expecting is supported.

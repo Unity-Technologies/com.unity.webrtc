@@ -1,5 +1,7 @@
 # DataChannel
 
+[!INCLUDE [banner-message](snippets/banner-message.md)]
+
 The **DataChannel** feature passes text strings and binary between peers. It has the same features as WebSocket and uses UDP protocol, giving it several high performance characteristics. 
 
 > [!NOTE]

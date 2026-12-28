@@ -1,5 +1,7 @@
 # Get statistics
 
+[!INCLUDE [banner-message](snippets/banner-message.md)]
+
 Audio, video and data packets sent over PeerConnection can be lost or delayed along the way, depending on network conditions. By using the statistics API, you can monitor the performance of your network and media pipeline and get clues as to the cause of the problem.
 
 ## Get [`RTCPeerConnection`](../api/Unity.WebRTC.RTCPeerConnection.html) statistics

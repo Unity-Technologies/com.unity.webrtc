@@ -1,5 +1,7 @@
 # Requirements
 
+[!INCLUDE [banner-message](snippets/banner-message.md)]
+
 This page lists the Unity version and platform that the package supports.
 
 ## Unity Version

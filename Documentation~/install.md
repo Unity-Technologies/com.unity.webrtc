@@ -1,5 +1,7 @@
 # Install package
 
+[!INCLUDE [banner-message](snippets/banner-message.md)]
+
 Select `Window/Package Manager` in the menu bar.
 
 ![Install Package Manager from menu bar](images/install_select_packman_menu_unity2020.png)
